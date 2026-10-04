@@ -33,9 +33,14 @@
 
 	const timeline = $derived([
 		{
-			year: '1970',
-			title: t('aboutPage.timeline.1970.title', locale),
-			description: t('aboutPage.timeline.1970.desc', locale)
+			year: '1953',
+			title: t('aboutPage.timeline.1953.title', locale),
+			description: t('aboutPage.timeline.1953.desc', locale)
+		},
+		{
+			year: '1964',
+			title: t('aboutPage.timeline.1964.title', locale),
+			description: t('aboutPage.timeline.1964.desc', locale)
 		},
 		{
 			year: '1995',
